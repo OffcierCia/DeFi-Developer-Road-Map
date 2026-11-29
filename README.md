@@ -498,6 +498,7 @@
 - [SCSVSv2](https://github.com/ComposableSecurity/SCSVS)
 - [Valuable Resources for Web3 Security](https://github.com/ZhangZhuoSJTU/Web3Bugs#valuable-resources-for-web3-security)
 - [Pashov Audit Group Skills](https://github.com/pashov/skills)
+- [NullClear Pre-Execution Firewall & Guarded JSON-RPC](https://github.com/Nullclear-Protocol/nullclear)
 
 # Further Readings
 
