@@ -798,6 +798,7 @@
 - [BuildBear](https://www.buildbear.io/)
 - [Frostbyte Wallet API](https://agent-gateway-kappa.vercel.app) - Multi-chain wallet REST API supporting 9 blockchains (Ethereum, Polygon, BSC, Arbitrum, Optimism, Avalanche, Base, Solana, Bitcoin) with HD wallet generation, token transfers, and cross-chain swaps.
 - [Frostbyte DeFi Trading API](https://agent-gateway-kappa.vercel.app) - Real-time token prices for 500+ tokens and DEX swap routing across multiple chains, designed for DeFi bots and AI agents.
+- [iAfri x402 APIs](https://x402.iafri.com) - 90 live pay-per-call Base/Solana USDC x402 v2 & MPP DeFi, security (tx guard, token rugcheck, OFAC), and market-data endpoints with a hosted remote MCP server (https://x402.iafri.com/mcp).
 
 #### Libraries
 
