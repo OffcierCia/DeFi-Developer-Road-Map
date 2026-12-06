@@ -877,6 +877,7 @@
 - [Free Smart Contract Security Audit](https://callisto.network/smart-contract-audit/) - Free smart contract security audits from Callisto Network
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Contract Library](https://library.dedaub.com) - Decompiler and vulnerability scanner for deployed contracts
+- [ap (Agent Primitives)](https://github.com/xgbtxy/ap) - Zero-dependency Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) for Solidity Tree-sitter AST navigation, Foundry remappings resolution, and `delegatecall`/`selfdestruct` taint and modifier guard-asymmetry static analysis
 
 #### Frontend Ethereum APIs
 
