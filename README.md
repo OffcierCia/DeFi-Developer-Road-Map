@@ -551,6 +551,7 @@
 - [Intro security hacking smart contracts on Ethereum](https://www.notonlyowner.com/learn/intro-security-hacking-smart-contracts-ethereum)
 - [Books & Researches](https://telegra.ph/Books--Researches-01-30)
 - [Per Aspera ad Astra](https://officercia.mirror.xyz/FvMKbibx7gDlufgZSkmYn77CI8HPBsVCeqUKmpXHr0k)
+- [Web3Guard Pro](https://guard.dovafy.com) - Unified deterministic multi-chain Web3 security API, MCP server (npx -y web3guard-mcp), and [free zero-RPC phishing URL checker](https://guard.dovafy.com/url-checker) covering Base, BSC, Arbitrum, Solana Token-2022, Ethereum, Optimism, and Polygon.
 
 #
 
