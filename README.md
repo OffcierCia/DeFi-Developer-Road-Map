@@ -872,6 +872,7 @@
 - [Trident](https://github.com/Ackee-Blockchain/trident) - Fuzzing framework for Solana DeFi smart contracts
 - [Adelaide](https://github.com/sec-bit/adelaide) - The SECBIT static analysis extension to Solidity compiler
 - [solc-verify](https://github.com/SRI-CSL/solidity/) - A modular verifier for Solidity smart contracts
+- [GuardeFi](https://guardefi.net/) - CLI for comparing storage layouts and checking project-defined invariants across Solidity upgrades
 - [Solidity security blog](https://github.com/sigp/solidity-security-blog) - Comprehensive list of known attack vectors and common anti-patterns
 - [Awesome Buggy ERC20 Tokens](https://github.com/sec-bit/awesome-buggy-erc20-tokens) - A Collection of Vulnerabilities in ERC20 Smart Contracts With Tokens Affected
 - [Free Smart Contract Security Audit](https://callisto.network/smart-contract-audit/) - Free smart contract security audits from Callisto Network
