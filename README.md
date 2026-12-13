@@ -389,6 +389,12 @@
 - [Meganode](https://meganode.nodereal.io)
 - [DirectRoute](https://directroute.nodereal.io)
 
+#### [Holosol](https://holosol.xyz) (Pay-per-call x402 v2 Multi-Chain RPC)
+
+- [Solana + 13 EVM Endpoints](https://holosol.xyz/.well-known/x402) - Pay-per-call JSON-RPC, WebSockets, and Yellowstone gRPC with 100x+ auto-chunked read limits (`10k getMultipleAccounts`, `500k eth_getLogs`) and zero API keys.
+- [MCP Server & OpenAPI 3.1](https://holosol.xyz/openapi.json) - Official MCP Registry `xyz.holosol/superrpc` (`https://holosol.xyz/mcp`).
+- [Live Production Proof (FTL)](https://ftl.holosol.xyz) - 37 Solana LP DEXs + atomic Composer running at $0 incremental RPC cost.
+
 #### Other Frameworks
 
 - [Frameworks List](https://ethereum.org/en/developers/docs/frameworks/) - Ethereum Frameworks Listing.
