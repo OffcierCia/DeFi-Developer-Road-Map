@@ -877,6 +877,7 @@
 - [Free Smart Contract Security Audit](https://callisto.network/smart-contract-audit/) - Free smart contract security audits from Callisto Network
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Contract Library](https://library.dedaub.com) - Decompiler and vulnerability scanner for deployed contracts
+- [AutoCat](https://autocatsol.com/) - Free Solana token risk scanner: price, liquidity, mint and freeze authority, top holders and the RugCheck score, with a read-only MCP server and a Telegram bot.
 
 #### Frontend Ethereum APIs
 
