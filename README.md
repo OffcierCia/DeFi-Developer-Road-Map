@@ -311,6 +311,7 @@
 - [Smart Contracts Threats DB](https://github.com/crytic/not-so-smart-contracts) - A compilation of the worst patterns.
 - [ETH.build](https://eth.build/) An Educational Sandbox For Web3
 - [Node Guardians](https://nodeguardians.io/) Story-rich Quests with practical coding challenges
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Inspect the recovery tool’s inputs, then [practice a lost swap response or bridge refund](https://www.bitpont.com/developers/quickstart/#sandbox) with simulated receipts in the local sandbox.
 
 # ZK-SNARKs
 
