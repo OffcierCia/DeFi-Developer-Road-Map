@@ -698,6 +698,7 @@
 - [Summing Up Smart Transitions](https://arxiv.org/pdf/2105.07663.pdf) - In this paper, authors present a generalization of first-order logic which can express the unbounded sum of balances.
 - [100+ Metrics for Software Startups - A Multi-Vocal Literature Review](https://arxiv.org/pdf/1901.04819.pdf) - Using data in the form of metrics can help software startups to make the right decisions amidst uncertainty and limited resources.
 - [Blockchain Networks: Data Structures of Bitcoin , Monero, Zcash, Ethereum, Ripple and IOTA](https://arxiv.org/pdf/2103.08712.pdf) - Authors discuss how blockchain data can be abstracted as various types of networks, and how network abstractions used to reap insights into the structure.
+- [Distributed Ledger Technology: Blockchain Compared to Directed Acyclic Graph](https://arxiv.org/pdf/1804.10013.pdf) - Authors compare the blockchain and directed acyclic graph (DAG) paradigms for distributed ledgers, using Bitcoin, Ethereum and Nano (XNO) as representative implementations: ledger data structures, consensus mechanisms, transaction confirmation confidence, ledger size and scalability.
 - [Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets](https://research.stlouisfed.org/publications/review/2021/02/05/decentralized-finance-on-blockchain-and-smart-contract-based-financial-markets) - Written by Fabian Schar, gives an overview of blockchain based markets with technical details but in a digestable format; great paper for new comers to the space.
 
 #### Special Author's compilations:
