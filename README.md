@@ -877,6 +877,7 @@
 - [Free Smart Contract Security Audit](https://callisto.network/smart-contract-audit/) - Free smart contract security audits from Callisto Network
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Contract Library](https://library.dedaub.com) - Decompiler and vulnerability scanner for deployed contracts
+- [U10 Aegis](https://pachecoluciano964-lab.github.io/u10-solana-shield/) - Real-time Solana SPL / Pump.fun token anti-rug scanner and open threat dataset (JSON/CSV/llms.txt) detecting wash-trading, bundled wallets, and liquidity traps.
 
 #### Frontend Ethereum APIs
 
