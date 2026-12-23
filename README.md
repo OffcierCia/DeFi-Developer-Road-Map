@@ -498,6 +498,7 @@
 - [SCSVSv2](https://github.com/ComposableSecurity/SCSVS)
 - [Valuable Resources for Web3 Security](https://github.com/ZhangZhuoSJTU/Web3Bugs#valuable-resources-for-web3-security)
 - [Pashov Audit Group Skills](https://github.com/pashov/skills)
+- [Recupero Open Blockchain Forensics Registries](https://github.com/DONJELESEIN/recupero-open-registries) - Open-data stablecoin freeze matrix, exchange LE channels, and multi-jurisdiction crypto sanctions datasets
 
 # Further Readings
 
