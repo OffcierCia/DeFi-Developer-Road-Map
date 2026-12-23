@@ -311,6 +311,7 @@
 - [Smart Contracts Threats DB](https://github.com/crytic/not-so-smart-contracts) - A compilation of the worst patterns.
 - [ETH.build](https://eth.build/) An Educational Sandbox For Web3
 - [Node Guardians](https://nodeguardians.io/) Story-rich Quests with practical coding challenges
+- [Find the Bug](https://shield.quillaudits.com/quiz/) - Free quiz with ten small Solidity contracts and one bug in each. After every answer you see the attack and the fix, and you can run both in Foundry.
 
 # ZK-SNARKs
 
