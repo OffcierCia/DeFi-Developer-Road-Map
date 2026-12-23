@@ -677,6 +677,7 @@
 - [Understand Volatility of Algorithmic Stablecoin: Modeling, Verification and Empirical Analysis](https://arxiv.org/pdf/2101.08423.pdf) - Authors performed a systematic empirical analysis on real transaction activities of the Basis Cash stablecoin to relate theoretical possibilities to market observations.
 - [T-Cash: Transferable Fiat Backed Coins](https://arxiv.org/pdf/2105.04485.pdf) - In this paper authors propose a transferable electronic cash scheme using blockchain technology which allows users to continuously reuse coins within the system.
 - [Pharos](https://pharos.watch/) - Open-source stablecoin analytics dashboard tracking peg stress, DEX liquidity, safety ratings, blacklist and freeze events, mint/burn flows, dependencies, and failed stablecoins across pegs and chains.
+- [BTCMox reserve coverage stress calculator](https://www.btcmox.com/stablecoin-reserve-coverage-stress-calculator/) - Models how reserve haircuts and redemption timing affect stablecoin coverage and immediate liquidity.
 
 #### General information:
 
