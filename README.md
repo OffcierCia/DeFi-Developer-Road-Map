@@ -457,6 +457,7 @@
 - [Watchdata](https://watchdata.io) - Provide simple and reliable API access to Ethereum blockchain
 - [GetBlock](https://getblock.io/) - Blockchain RPC access to Ethereum blockchain and 50 + others
 - [Azul](https://baseazul.dev/) - Free, no-signup public RPC for Base mainnet (chainId 8453). No API key required.
+- [NyxSynth Public Testnet Validators](https://github.com/NyxSynth/testnet-validators) - Open 1-command Docker validator kit for the post-quantum NyxSynth L1 public testnet (isolated anti-slashing signer enclave, deterministic 1-block finality, and RPC operator guide).
 
 #### Test Ether Faucets
 
