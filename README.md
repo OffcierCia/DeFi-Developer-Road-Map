@@ -798,6 +798,7 @@
 - [BuildBear](https://www.buildbear.io/)
 - [Frostbyte Wallet API](https://agent-gateway-kappa.vercel.app) - Multi-chain wallet REST API supporting 9 blockchains (Ethereum, Polygon, BSC, Arbitrum, Optimism, Avalanche, Base, Solana, Bitcoin) with HD wallet generation, token transfers, and cross-chain swaps.
 - [Frostbyte DeFi Trading API](https://agent-gateway-kappa.vercel.app) - Real-time token prices for 500+ tokens and DEX swap routing across multiple chains, designed for DeFi bots and AI agents.
+- [OpenGrid Solana Grid Calculator](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) - MIT-licensed offline grid spacing, break-even and fee calculator (TypeScript and Python) for Solana grid bots routed through Jupiter, with free Solana paper trading grid examples through the hosted OpenGrid MCP server. No private key needed.
 
 #### Libraries
 
