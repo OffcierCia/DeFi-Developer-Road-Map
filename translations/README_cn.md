@@ -253,6 +253,7 @@
 - [Sign in with Ethereum | SIWE](https://github.com/spruceid/siwe)- 使用消息签名对以太坊帐户进行身份验证的工作流程，以建立一个基于 cookie 的网络会话来管理用户元数据。
 - [Foundry](https://github.com/onbjerg/foundry-book) - 一个智能合约开发工具链，用于项目编译、依赖管理、测试、部署、链上交互等。
 - [Solmate](https://github.com/Rari-Capital/solmate) - 这些合同已通过审核，但在开发时并未考虑到用户。他们主要寻求优化 gas 和优化智能合约开发。
+- [OpenZeppelin Relayer](https://github.com/OpenZeppelin/openzeppelin-relayer) - 开源、自托管的交易中继器，支持 EVM 链、Solana 和 Stellar：通过 HTTP API 提交交易、管理 nonce（交易序号），使用密钥库、云 KMS、HashiCorp Vault 或 Turnkey 中保管的密钥签名，并支持 TypeScript 插件。
 
 #### 与智能合约交互
 
@@ -363,6 +364,7 @@
 - [黑客](https://github.com/geekshiv/Smart-Contract-Hacking)
 - [Secureum 训练营](https://hackmd.io/@secureum/bootcamp-epoch0-announcement)
 - [SCSVS](https://github.com/securing/SCSVS)
+- [Pashov Audit Group Skills](https://github.com/pashov/skills)
 - [检查智能合约](https://github.com/tintinweb/smart-contract-inspector)
 - [区块链安全夺旗](https://github.com/openblocksec/blocksec-ctfs)
 - [Builder 列表](https://based.builders)
@@ -813,6 +815,8 @@
 - [Ethereum Service](https://github.com/mesg-foundation/service-ethereum) - 一个 MESG 服务，用于与来自以太坊的事件进行交互并与之交互。
 - [Marmo](https://marmo.io/) - 用于简化与以太坊交互的 Python、JS 和 Java SDK。 使用中继器将交易成本卸载给中继器。
 - [Ethereum 日志框架](https://bitbucket.csiro.au/users/kli039/repos/ethereum-logging-framework/browse) - 为以太坊应用程序和网络提供高级日志记录功能，包括查询语言、查询处理器和日志记录代码生成
+- [HyperIndex](https://github.com/enviodev/hyperindex) - Envio 的多链区块链索引器。用 TypeScript 编写事件处理器，通过 GraphQL API 查询索引数据。
+- [HyperSync](https://docs.envio.dev/docs/HyperSync/overview) - Envio 的区块链数据 API，返回过滤后的区块、交易和日志，作为 JSON-RPC 的替代方案，提供 Node.js、Python、Rust 和 Go 客户端。
 
 #### 以太网客户端
 
