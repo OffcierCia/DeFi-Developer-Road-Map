@@ -877,6 +877,7 @@
 - [Free Smart Contract Security Audit](https://callisto.network/smart-contract-audit/) - Free smart contract security audits from Callisto Network
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Contract Library](https://library.dedaub.com) - Decompiler and vulnerability scanner for deployed contracts
+- [Chainwall](https://github.com/okcontract/chainwall) - Integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults
 
 #### Frontend Ethereum APIs
 
