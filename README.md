@@ -389,6 +389,12 @@
 - [Meganode](https://meganode.nodereal.io)
 - [DirectRoute](https://directroute.nodereal.io)
 
+#### [XRPC](https://xrpc.sh/privacy.html)(Zero-KYC, Zero-Logs Multi-Chain RPC over Tor v3 & I2P)
+
+- [Multi-Chain Endpoints (15 chains incl. ETH Archive, Base, Arbitrum, Optimism, Polygon, BSC, Solana, BTC, XMR)](https://xrpc.sh)
+- [Privacy & Tor v3 `.onion` / I2P Setup Guide](https://xrpc.sh/privacy.html)
+- [21-Tool MCP Server (`sh.xrpc/mcp`) with x402 / L402 Autonomous Payments](https://xrpc.sh/mcp)
+
 #### Other Frameworks
 
 - [Frameworks List](https://ethereum.org/en/developers/docs/frameworks/) - Ethereum Frameworks Listing.
