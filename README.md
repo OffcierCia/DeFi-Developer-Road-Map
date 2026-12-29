@@ -498,6 +498,7 @@
 - [SCSVSv2](https://github.com/ComposableSecurity/SCSVS)
 - [Valuable Resources for Web3 Security](https://github.com/ZhangZhuoSJTU/Web3Bugs#valuable-resources-for-web3-security)
 - [Pashov Audit Group Skills](https://github.com/pashov/skills)
+- [Hackerbane Public Security Audit Reports](https://github.com/hackerbane-audits/public-reports) — Published security audit reports (PDF, HTML, and technical Markdown summaries) covering Ethereum EIP-7928 clients (geth/reth), oksolc Solidity compiler, Bitcoin Core BIP 460, ZeroDev EIP-7702, and Chainlink CCIP bridges
 
 # Further Readings
 
