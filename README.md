@@ -484,6 +484,7 @@
 - [Rimble Design System](https://rimble.consensys.design/) - Adaptable components and design standards for decentralized applications.
 - [brave-ui](https://github.com/brave/brave-ui) - List of reusable React components to empower your brave UI
 - [DApp frontend security](https://blog.embarklabs.io/news/2020/01/30/dapp-frontend-security/index.html) - In this article, Author will take a look at security for DApps.
+- [KYC Flows](https://www.kycflows.com) - Dated screenshots of embedded-wallet and KYC sign-up flows, with side-by-side comparisons
 
 # Project management
 
