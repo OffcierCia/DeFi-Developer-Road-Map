@@ -798,6 +798,8 @@
 - [BuildBear](https://www.buildbear.io/)
 - [Frostbyte Wallet API](https://agent-gateway-kappa.vercel.app) - Multi-chain wallet REST API supporting 9 blockchains (Ethereum, Polygon, BSC, Arbitrum, Optimism, Avalanche, Base, Solana, Bitcoin) with HD wallet generation, token transfers, and cross-chain swaps.
 - [Frostbyte DeFi Trading API](https://agent-gateway-kappa.vercel.app) - Real-time token prices for 500+ tokens and DEX swap routing across multiple chains, designed for DeFi bots and AI agents.
+- [TxGuard](https://txguard.app) - Simulates unsigned transactions before signing and returns ALLOW/WARN/BLOCK verdicts for AI agents; full forensic reports are paid via x402.
+- [SwapRail](https://swaprail.txguard.app) - Pay-per-call x402 API that provides token prices and encodes DEX swap transactions for AI agents.
 
 #### Libraries
 
