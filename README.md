@@ -409,6 +409,7 @@
 - [Foundry](https://github.com/onbjerg/foundry-book) - A smart contract development toolchain for project compilation, dependency management, testing, deployments, on-chain interactions...
 - [Solmate](https://github.com/Rari-Capital/solmate) - These contracts have been audited but they were not developed with users in mind. They mainly seek to optimize gas and optimizations for smart contract development
 - [OpenZeppelin Relayer](https://github.com/OpenZeppelin/openzeppelin-relayer) - Open-source, self-hosted transaction relayer for EVM chains, Solana and Stellar: submits transactions through an HTTP API, manages nonces, signs with keys held in a keystore, a cloud KMS, HashiCorp Vault or Turnkey, and takes TypeScript plugins.
+- [evm-upgrade-guard](https://github.com/0x3f97/evm-upgrade-guard) - Read-only, zero-dependency Python CLI (MIT) for pre-execution EVM proxy upgrade, timelock calldata decoding, Sourcify v2 implementation verification, and zero-key EIP-1967 storage-slot diffing across Ethereum, Arbitrum, Base, Optimism, and BSC.
 
 #### Interacting with Smart Contract
 
